@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Smart Campus Dashboard for university events, clubs, announcements and services.">
+    <title>Smart Campus | Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="header-container">
+
+            <a href="#home" class="logo">
+                <span class="logo-icon">🎓</span>
+                <span>Smart<span class="logo-highlight">Campus</span></span>
+            </a>
+
+            <nav class="navbar" aria-label="Main navigation">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#events" class="nav-link">Events</a>
+                <a href="#clubs" class="nav-link">Clubs</a>
+                <a href="#services" class="nav-link">Services</a>
+            </nav>
+
+            <button id="theme-toggle" class="theme-toggle"
+                type="button" aria-label="Switch to dark mode"
+                aria-pressed="false">
+                <span id="theme-icon">🌙</span>
+                <span id="theme-text">Dark Mode</span>
+            </button>
+
+        </div>
+    </header>
+
+
+    <main id="home">
+
+        <section class="welcome-section">
+            <div class="welcome-content">
+                <p class="eyebrow">YOUR CAMPUS, CONNECTED</p>
+
+                <h1>Welcome to <span>Smart Campus</span></h1>
+
+                <p class="welcome-description">
+                    Everything happening on campus, all in one place.
+                    Discover events, connect with clubs and stay updated.
+                </p>
+
+                <a href="#dashboard" class="primary-button">
+                    Explore Dashboard →
+                </a>
+            </div>
+
+            <div class="welcome-visual">
+                <div class="visual-card">
+                    <span class="visual-emoji">🏛️</span>
+                    <h3>Campus Life</h3>
+                    <p>Learn. Connect. Grow.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="dashboard-section" id="dashboard">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">CAMPUS OVERVIEW</p>
+                    <h2>Your Campus Dashboard</h2>
+                    <p class="section-description">
+                        Explore the latest updates and opportunities.
+                    </p>
+                </div>
+
+                <span class="live-status">
+                    <span class="status-dot"></span>
+                    Campus Updates
+                </span>
+            </div>
+
+
+            <div class="dashboard-shell">
+
+                <div class="dashboard-grid">
+
+                    <!-- Campus Events Card -->
+                    <article class="dashboard-card" id="events">
+                        <div class="card-top">
+                            <div class="card-icon purple">📅</div>
+                            <span class="card-label">UPCOMING</span>
+                        </div>
+
+                        <h3>Campus Events</h3>
+
+                        <p>
+                            Stay updated with workshops, technical fests,
+                            seminars and cultural activities.
+                        </p>
+
+                        <div class="card-details">
+                            <span>🎤 Tech Fest 2026</span>
+                            <span>📍 Main Auditorium</span>
+                        </div>
+
+                        <a href="#events" class="card-action">
+                            Explore Events →
+                        </a>
+                    </article>
+
+
+                    <!-- Student Clubs Card -->
+                    <article class="dashboard-card" id="clubs">
+                        <div class="card-top">
+                            <div class="card-icon orange">👥</div>
+                            <span class="card-label">GET INVOLVED</span>
+                        </div>
+
+                        <h3>Student Clubs</h3>
+
+                        <p>
+                            Discover communities, develop new skills
+                            and connect with students who share your interests.
+                        </p>
+
+                        <div class="card-details">
+                            <span>💻 Coding Club</span>
+                            <span>🤖 Robotics Club</span>
+                        </div>
+
+                        <a href="#clubs" class="card-action">
+                            Discover Clubs →
+                        </a>
+                    </article>
+
+
+                    <!-- Announcements Card -->
+                    <article class="dashboard-card" id="announcements">
+                        <div class="card-top">
+                            <div class="card-icon blue">📢</div>
+                            <span class="card-label card-status card-status--urgent">
+                                IMPORTANT
+                            </span>
+                        </div>
+
+                        <h3>Announcements</h3>
+
+                        <p>
+                            Never miss important academic notices,
+                            examination updates and campus notifications.
+                        </p>
+
+                        <div class="card-details">
+                            <span>📌 Academic Updates</span>
+                            <span>📝 Examination Notices</span>
+                        </div>
+
+                        <a href="#announcements" class="card-action">
+                            View Announcements →
+                        </a>
+                    </article>
+
+
+                    <!-- Campus Services Card -->
+                    <article class="dashboard-card" id="services">
+                        <div class="card-top">
+                            <div class="card-icon green">🏢</div>
+                            <span class="card-label">STUDENT SUPPORT</span>
+                        </div>
+
+                        <h3>Campus Services</h3>
+
+                        <p>
+                            Find essential campus facilities and
+                            student support services easily.
+                        </p>
+
+                        <div class="card-details">
+                            <span>📚 Library</span>
+                            <span>🚌 Transport</span>
+                        </div>
+
+                        <a href="#services" class="card-action">
+                            Explore Services →
+                        </a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <section class="quick-info">
+            <div class="quick-info-content">
+                <div>
+                    <p class="eyebrow">STUDENT EXPERIENCE</p>
+                    <h2>Make the most of campus life.</h2>
+                    <p>
+                        Stay informed, participate in activities
+                        and make every campus experience count.
+                    </p>
+                </div>
+
+                <div class="quick-info-icon">✨</div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <footer class="footer">
+        <p>© <span id="year"></span> Smart Campus Dashboard</p>
+        <p>Designed for a smarter campus experience.</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
